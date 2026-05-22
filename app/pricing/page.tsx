@@ -303,7 +303,7 @@ export default function PricingPage() {
       <section className="relative h-[55vh] min-h-[420px] flex flex-col items-center justify-center text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/Hero.jpg"
+            src="/pic 2.png"
             alt="Pricing Hero"
             fill
             className="object-cover object-center"
@@ -491,7 +491,7 @@ export default function PricingPage() {
       <section className="relative py-28 px-6 text-center overflow-hidden bg-[#60715E]">
         <div className="absolute inset-0">
           <Image
-            src="/Hero.jpg"
+            src="/Hero.png"
             alt=""
             fill
             className="object-cover opacity-10 mix-blend-overlay"
