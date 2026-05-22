@@ -205,7 +205,7 @@ export default function ServicesPage() {
       <section className="relative h-[60vh] min-h-[450px] flex items-center justify-center text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src={settings.services_hero_image || "/Hero.jpg"}
+            src={settings.services_hero_image || "/pic 1.png"}
             alt="Services"
             fill
             className="object-cover"
@@ -281,7 +281,7 @@ export default function ServicesPage() {
       {/* ── CTA ── */}
       <section className="relative py-28 px-6 text-center overflow-hidden bg-brand">
         <div className="absolute inset-0">
-          <Image src={settings.cta_bg_image || "/Hero.jpg"} alt="" fill className="object-cover opacity-10 mix-blend-overlay" />
+          <Image src={settings.cta_bg_image || "/Hero.png"} alt="" fill className="object-cover opacity-10 mix-blend-overlay" />
           <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 via-transparent to-brand-dark/60" />
         </div>
         <div className="relative z-10 max-w-3xl mx-auto">

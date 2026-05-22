@@ -28,7 +28,7 @@ export default function AboutPage() {
       <section className="relative h-[70vh] min-h-[500px] flex items-center justify-center text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src={settings.about_hero_image || "/photo_2026-05-09_08-39-32.jpg"}
+            src={settings.about_hero_image || "/About.png"}
             alt="Next-Level Fitness"
             fill
             className="object-cover object-center"
@@ -88,7 +88,7 @@ export default function AboutPage() {
 
           <div className="relative h-[420px] rounded-2xl overflow-hidden ring-1 ring-white/[0.07] shadow-2xl">
             <Image
-              src={settings.about_story_image || "/Hero.jpg"}
+              src={settings.about_story_image || "/pic 1.png"}
               alt="Next-Level Fitness"
               fill
               className="object-cover object-center"
@@ -226,7 +226,7 @@ export default function AboutPage() {
       <section className="relative py-28 px-6 text-center overflow-hidden bg-brand">
         <div className="absolute inset-0">
           <Image
-            src={settings.cta_bg_image || "/Hero.jpg"}
+            src={settings.cta_bg_image || "/Hero.png"}
             alt=""
             fill
             className="object-cover opacity-10 mix-blend-overlay"

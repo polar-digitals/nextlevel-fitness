@@ -124,7 +124,7 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src={settings.hero_image || "/Hero.jpg"}
+            src={settings.hero_image || "/Hero.png"}
             alt="Next-Level Fitness Gym"
             fill
             className="object-cover"
@@ -136,17 +136,17 @@ export default function Home() {
 
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand/20 rounded-full blur-[120px] pointer-events-none" />
 
-        <div className="relative z-10 max-w-5xl mx-auto px-6 pt-32">
-          <div className="animate-float-up inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white/90 mb-8">
+        <div className="relative z-10 max-w-5xl mx-auto px-6 pt-24 pb-8">
+          <div className="animate-float-up inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white/90 mb-5">
             <Zap className="w-4 h-4 text-brand-light fill-brand-light" />
             Addis Ababa&apos;s Premium Fitness Destination
           </div>
 
-          <h1 className="animate-float-up delay-100 text-gradient text-6xl md:text-8xl lg:text-9xl font-black uppercase tracking-tighter font-space leading-[0.85] mb-6 drop-shadow-2xl whitespace-pre-line">
+          <h1 className="animate-float-up delay-100 text-gradient text-6xl md:text-8xl lg:text-9xl font-black uppercase tracking-tighter font-space leading-[0.85] mb-4 drop-shadow-2xl whitespace-pre-line">
             {settings.hero_heading || "UNLEASH\nYOUR\nPOWER."}
           </h1>
 
-          <p className="animate-float-up delay-200 text-lg md:text-xl text-white/70 mb-10 max-w-2xl mx-auto font-medium leading-relaxed">
+          <p className="animate-float-up delay-200 text-lg md:text-xl text-white/70 mb-6 max-w-2xl mx-auto font-medium leading-relaxed">
             {settings.hero_subheading || "Reach your goals at Next-Level Fitness. Build strength, improve your health, and change your body in our premium, modern gym."}
           </p>
 
@@ -166,7 +166,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="animate-float-up delay-500 mt-20 flex flex-col items-center gap-2 text-white/30">
+          <div className="animate-float-up delay-500 mt-10 flex flex-col items-center gap-2 text-white/30">
             <div className="w-px h-12 bg-gradient-to-b from-transparent to-brand-light/60" />
             <span className="text-xs tracking-[0.2em] uppercase">Scroll</span>
           </div>
@@ -177,7 +177,7 @@ export default function Home() {
       <section className="relative py-32 flex flex-col items-center justify-center text-center overflow-hidden min-h-screen">
         <div className="absolute inset-0 z-0">
           <Image
-            src={settings.about_image || "/photo_2026-05-09_08-39-32.jpg"}
+            src={settings.about_image || "/About.png"}
             alt="About Next-Level Fitness"
             fill
             className="object-cover object-center"
@@ -487,7 +487,7 @@ export default function Home() {
       <section className="relative py-28 px-6 text-center overflow-hidden bg-brand">
         <div className="absolute inset-0">
           <Image
-            src="/Hero.jpg"
+            src="/Hero.png"
             alt=""
             fill
             className="object-cover opacity-10 mix-blend-overlay"

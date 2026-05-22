@@ -32,7 +32,7 @@ type ClassEntry = {
 const DEFAULT_CLASSES: ClassEntry[] = [
   { day: "Monday", time: "06:00 – 07:00 AM", activity: "AEROBICS", trainer: "Abel Gebeyehu", session: "MORNING" },
   { day: "Monday", time: "07:00 – 08:00 PM", activity: "AEROBICS", trainer: "Kidist Melak", session: "EVENING" },
-  { day: "Tuesday", time: "07:00 – 08:00 PM", activity: "SPINNING BIKE", trainer: "G/mariam Tismaw", session: "EVENING", bookable: true },
+  { day: "Tuesday", time: "07:00 – 08:00 PM", activity: "SPINNING BIKE", trainer: "G/mariam Tismaw", session: "EVENING" },
   { day: "Wednesday", time: "07:00 – 08:00 PM", activity: "AEROBICS & TAYBO", trainer: "Akilu Seid", session: "EVENING" },
   { day: "Thursday", time: "06:00 – 07:00 AM", activity: "CROSSFIT", trainer: "Natsuyel Tesfaye", session: "MORNING" },
   { day: "Thursday", time: "07:00 – 08:00 PM", activity: "SPINNING BIKE", trainer: "G/mariam Tismaw", session: "EVENING" },
@@ -65,7 +65,7 @@ export default function ClassesPage() {
       <section className="relative h-[75vh] min-h-[520px] flex flex-col items-center justify-center text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src={settings.classes_hero_image || "/photo_2026-05-09_08-39-01.jpg"}
+            src={settings.classes_hero_image || "/pic 2.png"}
             alt="Group Class"
             fill
             className="object-cover object-top"
@@ -215,7 +215,7 @@ export default function ClassesPage() {
       {/* ── CTA ── */}
       <section className="relative py-28 px-6 text-center overflow-hidden bg-brand">
         <div className="absolute inset-0">
-          <Image src={settings.cta_bg_image || "/Hero.jpg"} alt="" fill className="object-cover opacity-10 mix-blend-overlay" />
+          <Image src={settings.cta_bg_image || "/Hero.png"} alt="" fill className="object-cover opacity-10 mix-blend-overlay" />
           <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/60 via-transparent to-brand-dark/60" />
         </div>
         <div className="relative z-10 max-w-xl mx-auto">
